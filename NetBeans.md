@@ -1,0 +1,1 @@
+1. Entrar a la pagina oficial de NetBeans
